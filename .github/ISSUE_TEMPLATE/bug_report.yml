@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem in Cyber-Hygiene.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. Please remove secrets and personal data from logs and screenshots.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app
+        2. Start an audit
+        3. Open ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App or source version
+      placeholder: 1.0.0+1
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Device, OS, Flutter version, Dart version
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Attach relevant logs or captures. Redact personal information.
