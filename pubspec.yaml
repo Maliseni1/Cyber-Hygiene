@@ -1,5 +1,5 @@
 name: cyber_hygiene
-description: "A new Flutter project."
+description: "A personal cybersecurity auditor for hygiene scores, app scans, permissions, breach demos, and password generation."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
